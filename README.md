@@ -4,7 +4,7 @@ I'm Ognjen, a fullstack developer based in Serbia
 
 # My Projects
 
-Hi! I'm a final-year student interested in software development, particularly full-stack web development. I'm continuously improving my skills by building practical applications and working with different technologies.
+I'm a final-year student interested in software development, particularly full-stack web development. I'm continuously improving my skills by building practical applications and working with different technologies.
 
 This repository contains my academic and personal software development projects, covering frontend and backend development.
 
