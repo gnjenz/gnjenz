@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Ognjen, a fullstack developer based in Serbia
+I'm Ognjen, a fullstack developer based in Serbia.
 
 # My Projects
 
