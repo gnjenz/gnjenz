@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**gnjenz/gnjenz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Ognjen, a fullstack developer based in Serbia
 
-Here are some ideas to get you started:
+# My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi! I'm a final-year student interested in software development, particularly full-stack web development. I'm continuously improving my skills by building practical applications and working with different technologies.
+
+This repository contains my academic and personal software development projects, covering frontend and backend development.
+
+### Technologies
+- **Frontend:** React, Next.js, TypeScript, Angular, Ionic
+- **Backend:** Node.js, Express.js
+- **Databases:** PostgreSQL, Firebase, SQL
+- **Other tools:** Git, GitHub, Docker, Swagger
+
+### Projects
+- **Runner Matching App** – Full-stack application built with Next.js, featuring JWT authentication, Leaflet maps and Cloudinary integration.
+- **To-Do App** – Task management application built with React and TypeScript, supporting task creation, completion, deletion and filtering.
+- **Barber Booking App** – Appointment booking application built with Angular, Ionic and Firebase Realtime Database.
+
+Each project is organized in its own directory and includes its source code and relevant documentation.
