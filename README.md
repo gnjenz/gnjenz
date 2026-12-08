@@ -9,10 +9,12 @@ I'm a final-year student interested in software development, particularly full-s
 This repository contains my academic and personal software development projects, covering frontend and backend development.
 
 ### Technologies
-- **Frontend:** React, Next.js, TypeScript, Angular, Ionic
-- **Backend:** Node.js, Express.js
-- **Databases:** PostgreSQL, Firebase, SQL
-- **Other tools:** Git, GitHub, Docker, Swagger
+| Area          | Technologies                                  |
+| ------------- | -------------------------------------------- |
+| Frontend      | React, Next.js, TypeScript, Angular, Ionic   |
+| Backend       | Node.js, Express.js                          |
+| Databases     | PostgreSQL, Firebase, SQL                    |
+| Other Tools   | Git, GitHub, Docker, Swagger                 |
 
 ### Projects
 - **Runner Matching App** – Full-stack application built with Next.js, featuring JWT authentication, Leaflet maps and Cloudinary integration.
